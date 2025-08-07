@@ -4,11 +4,23 @@ import { Component } from '@angular/core';
   selector: 'app-login',
   imports: [],
   template: `
+  <div>
+  <form class="form">
+  <input type="email" placeholder="teclea tu email">
+  <button type="button">Enviar datos</button>
+  </form>
     <p>
       login works!
     </p>
   `,
-  styles: ``
+  styles: `
+  
+  .forma{
+  background-color:orange;
+  color:"blue";
+  }
+  
+  `
 })
 export class Login {
 
