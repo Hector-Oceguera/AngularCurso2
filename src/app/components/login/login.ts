@@ -6,8 +6,9 @@ import { Component } from '@angular/core';
   template: `
   <div>
   <form class="form">
-  <input type="email" placeholder="teclea tu email">
-  <button type="button">Enviar datos</button>
+     <input type="email" placeholder="Teclea tu email">
+     <input type="text" placeholder="Teclea tu Usuario" requerido>
+     <button type="button">Enviar datos</button>
   </form>
     <p>
       login works!
@@ -15,7 +16,7 @@ import { Component } from '@angular/core';
   `,
   styles: `
   
-  .forma{
+  .form{
   background-color:orange;
   color:"blue";
   }
